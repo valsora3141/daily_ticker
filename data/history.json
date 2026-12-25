@@ -1,6 +1,69 @@
 {
   "days": [
     {
+      "date": "2026-11-06",
+      "next_trading_date": "2026-11-09",
+      "total": 6,
+      "hits": 4,
+      "hit_rate": 66.7,
+      "results": [
+        {
+          "ticker": "009160",
+          "name": "SIMPAC",
+          "predicted_prob": 38.3,
+          "grade": "C",
+          "actual_high_pct": 1.67,
+          "actual_close_pct": -1.48,
+          "hit": false
+        },
+        {
+          "ticker": "002220",
+          "name": "한일철강",
+          "predicted_prob": 35.6,
+          "grade": "C",
+          "actual_high_pct": 2.19,
+          "actual_close_pct": 0.34,
+          "hit": true
+        },
+        {
+          "ticker": "302440",
+          "name": "SK바이오사이언스",
+          "predicted_prob": 34.9,
+          "grade": "C",
+          "actual_high_pct": 12.29,
+          "actual_close_pct": 5.62,
+          "hit": true
+        },
+        {
+          "ticker": "004410",
+          "name": "서울식품",
+          "predicted_prob": 32.0,
+          "grade": "C",
+          "actual_high_pct": 2.79,
+          "actual_close_pct": 2.57,
+          "hit": true
+        },
+        {
+          "ticker": "030190",
+          "name": "NICE평가정보",
+          "predicted_prob": 24.9,
+          "grade": "D",
+          "actual_high_pct": 2.59,
+          "actual_close_pct": 0.79,
+          "hit": true
+        },
+        {
+          "ticker": "035250",
+          "name": "강원랜드",
+          "predicted_prob": 19.8,
+          "grade": "D",
+          "actual_high_pct": 0.0,
+          "actual_close_pct": -2.7,
+          "hit": false
+        }
+      ]
+    },
+    {
       "date": "2026-11-05",
       "next_trading_date": "2026-11-06",
       "total": 10,
@@ -9974,10 +10037,10 @@
     }
   ],
   "aggregate": {
-    "total_predictions": 1000,
-    "total_hits": 512,
-    "hit_rate": 51.2,
-    "days_tracked": 108,
-    "updated_at": "2026-12-24 14:48"
+    "total_predictions": 1006,
+    "total_hits": 516,
+    "hit_rate": 51.3,
+    "days_tracked": 109,
+    "updated_at": "2026-12-25 14:44"
   }
 }
