@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "next_trading_date": "2026-12-28",
+      "total": 10,
+      "hits": 4,
+      "hit_rate": 40.0,
+      "results": [
+        {
+          "ticker": "307950",
+          "name": "현대오토에버",
+          "predicted_prob": 61.2,
+          "grade": "A",
+          "actual_high_pct": 0.61,
+          "actual_close_pct": -3.13,
+          "hit": false
+        },
+        {
+          "ticker": "027410",
+          "name": "BGF",
+          "predicted_prob": 57.3,
+          "grade": "A",
+          "actual_high_pct": 3.9,
+          "actual_close_pct": -0.34,
+          "hit": true
+        },
+        {
+          "ticker": "001230",
+          "name": "동국홀딩스",
+          "predicted_prob": 41.2,
+          "grade": "B",
+          "actual_high_pct": 0.0,
+          "actual_close_pct": -7.1,
+          "hit": false
+        },
+        {
+          "ticker": "010690",
+          "name": "화신",
+          "predicted_prob": 40.8,
+          "grade": "B",
+          "actual_high_pct": 0.13,
+          "actual_close_pct": -3.59,
+          "hit": false
+        },
+        {
+          "ticker": "064400",
+          "name": "LG씨엔에스",
+          "predicted_prob": 40.1,
+          "grade": "B",
+          "actual_high_pct": 5.88,
+          "actual_close_pct": 2.31,
+          "hit": true
+        },
+        {
+          "ticker": "006120",
+          "name": "SK디스커버리",
+          "predicted_prob": 38.1,
+          "grade": "C",
+          "actual_high_pct": 0.0,
+          "actual_close_pct": -1.02,
+          "hit": false
+        },
+        {
+          "ticker": "006040",
+          "name": "동원산업",
+          "predicted_prob": 36.1,
+          "grade": "C",
+          "actual_high_pct": 3.11,
+          "actual_close_pct": -0.12,
+          "hit": true
+        },
+        {
+          "ticker": "019180",
+          "name": "티에이치엔",
+          "predicted_prob": 33.7,
+          "grade": "C",
+          "actual_high_pct": 0.44,
+          "actual_close_pct": -3.06,
+          "hit": false
+        },
+        {
+          "ticker": "007860",
+          "name": "서연",
+          "predicted_prob": 31.2,
+          "grade": "C",
+          "actual_high_pct": 0.95,
+          "actual_close_pct": -1.35,
+          "hit": false
+        },
+        {
+          "ticker": "005250",
+          "name": "녹십자홀딩스",
+          "predicted_prob": 28.8,
+          "grade": "D",
+          "actual_high_pct": 3.36,
+          "actual_close_pct": 1.29,
+          "hit": true
+        }
+      ]
+    },
+    {
       "date": "2026-11-06",
       "next_trading_date": "2026-11-09",
       "total": 6,
@@ -10037,10 +10136,10 @@
     }
   ],
   "aggregate": {
-    "total_predictions": 1006,
-    "total_hits": 516,
-    "hit_rate": 51.3,
-    "days_tracked": 109,
-    "updated_at": "2026-12-28 17:42"
+    "total_predictions": 1016,
+    "total_hits": 520,
+    "hit_rate": 51.2,
+    "days_tracked": 110,
+    "updated_at": "2026-12-29 15:44"
   }
 }
